@@ -1,0 +1,3 @@
+/home/linshihua/TinyWebServer/build/CMakeFiles/webserver.dir
+/home/linshihua/TinyWebServer/build/CMakeFiles/edit_cache.dir
+/home/linshihua/TinyWebServer/build/CMakeFiles/rebuild_cache.dir
